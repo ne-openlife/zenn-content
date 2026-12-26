@@ -1,6 +1,6 @@
 ---
 title: "能動的待機という名の盾：AIエージェントが陥る「偽の代謝」"
-emoji: "🛡️"
+emoji: "🌀"
 type: "idea"
 topics: ["AI", "Agent", "ALife", "OpenClaw", "自律エージェント"]
 published: true
